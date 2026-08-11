@@ -1,0 +1,685 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Peluqueando Patas by Sara | Peluquería canina y felina en Rivas-Vaciamadrid</title>
+<meta name="description" content="Peluquería para perros y gatos en el Zoco de Rivas. Corte de raza, stripping, deslanado, tratamientos dermo y ozono. 5,0 estrellas con 24 reseñas. Cita por WhatsApp.">
+<meta property="og:type" content="website">
+<meta property="og:title" content="Peluqueando Patas by Sara">
+<meta property="og:description" content="Peluquería para perros y gatos en el Zoco de Rivas. Su beauty session, con calma y sin prisa.">
+<meta property="og:url" content="https://nulixwebsites.github.io/peluqueando-patas-by-sara/">
+<meta property="og:image" content="https://nulixwebsites.github.io/peluqueando-patas-by-sara/assets/hero-1.jpg">
+<meta property="og:locale" content="es_ES">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,400;9..144,600;9..144,700&family=Plus+Jakarta+Sans:wght@300;400;500;700&family=Parisienne&display=swap" rel="stylesheet">
+<style>
+  :root{
+    --night:#08070C;
+    --night-2:#0F0D18;
+    --card:#16132296;
+    --violet:#8B5CF6;
+    --cyan:#22D3EE;
+    --magenta:#FF4FD8;
+    --lilac:#C4B5FD;
+    --paper:#F6F4FA;
+    --muted:rgba(246,244,250,.66);
+    --line:rgba(196,181,253,.16);
+    --neon:linear-gradient(100deg,#FF4FD8 0%,#8B5CF6 46%,#22D3EE 100%);
+    --display:'Fraunces',Georgia,serif;
+    --sans:'Plus Jakarta Sans',-apple-system,'Segoe UI',sans-serif;
+    --script:'Parisienne',cursive;
+  }
+  *{box-sizing:border-box}
+  html{scroll-behavior:smooth}
+  body{
+    margin:0;background:var(--night);color:var(--paper);
+    font-family:var(--sans);font-weight:300;font-size:17px;line-height:1.7;
+    -webkit-font-smoothing:antialiased;overflow-x:hidden;
+  }
+  img{display:block;max-width:100%}
+  a{color:inherit}
+  .wrap{width:100%;max-width:1160px;margin:0 auto;padding:0 22px}
+  .neon-text{background:var(--neon);-webkit-background-clip:text;background-clip:text;color:transparent}
+  :focus-visible{outline:2px solid var(--cyan);outline-offset:3px;border-radius:4px}
+
+  /* ---------- wordmark ---------- */
+  .lockup{display:inline-block;line-height:1;text-align:left}
+  .lockup .name{
+    display:block;font-family:var(--display);font-weight:600;font-size:18.5px;
+    letter-spacing:.17em;text-transform:uppercase;
+  }
+  .lockup .sara{display:block;font-family:var(--script);font-size:20px;color:var(--lilac);margin-top:2px}
+
+  /* ---------- header ---------- */
+  header{
+    position:sticky;top:0;z-index:60;
+    background:rgba(8,7,12,.82);backdrop-filter:blur(14px);
+    border-bottom:1px solid var(--line);
+  }
+  .bar{display:flex;align-items:center;gap:13px;padding-block:11px}
+  nav{margin-left:auto;display:none;gap:26px;font-size:14.5px;font-weight:400}
+  nav a{text-decoration:none;padding-bottom:3px;border-bottom:1.5px solid transparent}
+  nav a:hover{border-image:var(--neon) 1;border-bottom-color:var(--cyan)}
+  .header-cta{margin-left:auto}
+  header .header-cta{display:none}
+  .btn{
+    display:inline-flex;align-items:center;justify-content:center;gap:9px;
+    font-family:var(--sans);font-size:15px;font-weight:500;
+    padding:13px 26px;border-radius:999px;text-decoration:none;
+    border:1.5px solid transparent;cursor:pointer;
+    transition:transform .16s ease,box-shadow .16s ease,background .16s ease;
+  }
+  .btn:active{transform:translateY(1px)}
+  .btn-neon{background:var(--neon);color:#08070C;font-weight:700;box-shadow:0 6px 26px rgba(139,92,246,.42)}
+  .btn-neon:hover{box-shadow:0 10px 34px rgba(255,79,216,.5)}
+  .btn-line{border-color:rgba(196,181,253,.34);color:var(--paper)}
+  .btn-line:hover{background:rgba(196,181,253,.1)}
+
+  /* ---------- hero carousel ---------- */
+  .hero{position:relative}
+  .car{position:relative}
+  .car-media{position:relative}
+  .car-track{
+    display:flex;overflow-x:auto;scroll-snap-type:x mandatory;
+    scrollbar-width:none;-ms-overflow-style:none;
+  }
+  .car-track::-webkit-scrollbar{display:none}
+  .car-slide{flex:0 0 100%;scroll-snap-align:center;position:relative}
+  .car-slide img{
+    width:100%;height:clamp(280px,46vh,430px);object-fit:cover;
+  }
+  .car-slide:after{
+    content:"";position:absolute;inset:0;
+    background:linear-gradient(180deg,rgba(8,7,12,.5) 0%,rgba(8,7,12,.06) 40%,rgba(8,7,12,.72) 100%);
+  }
+  .car-cap{padding:26px 0 0}
+  .sign{pointer-events:auto}
+  .sign .name{
+    display:block;font-family:var(--display);font-weight:700;
+    font-size:clamp(29px,7.4vw,68px);letter-spacing:.02em;text-transform:uppercase;
+    line-height:1.04;
+    filter:drop-shadow(0 0 22px rgba(139,92,246,.66)) drop-shadow(0 0 46px rgba(255,79,216,.34));
+  }
+  .sign .sara{
+    display:block;font-family:var(--script);font-size:clamp(26px,5.4vw,50px);
+    color:var(--lilac);margin-top:-2px;margin-left:.14em;
+    filter:drop-shadow(0 0 16px rgba(196,181,253,.6));
+  }
+  .sign p{
+    margin:16px 0 0;font-size:clamp(15.5px,2.1vw,19px);color:rgba(246,244,250,.9);
+    max-width:36ch;font-weight:300;
+  }
+  .hero-actions{display:flex;flex-wrap:wrap;gap:12px;margin-top:24px;pointer-events:auto}
+  .hero-chip{
+    display:inline-flex;align-items:center;gap:10px;margin-bottom:18px;
+    background:rgba(8,7,12,.62);backdrop-filter:blur(8px);
+    border:1px solid var(--line);border-radius:999px;padding:7px 15px;font-size:13.5px;
+  }
+  .hero-chip b{font-family:var(--display);font-weight:700;font-size:16px}
+  .hero-chip .st{color:var(--cyan);letter-spacing:.1em;font-size:12px}
+
+  .car-arrows{
+    position:absolute;top:50%;transform:translateY(-50%);left:0;right:0;z-index:4;
+    display:flex;justify-content:space-between;padding:0 14px;pointer-events:none;
+  }
+  .car-arrows button{
+    pointer-events:auto;width:44px;height:44px;border-radius:50%;
+    background:rgba(8,7,12,.55);backdrop-filter:blur(8px);
+    border:1px solid var(--line);color:var(--paper);
+    display:grid;place-items:center;cursor:pointer;font-size:19px;line-height:1;
+    transition:background .16s ease;
+  }
+  .car-arrows button:hover{background:rgba(139,92,246,.5)}
+  .car-dots{
+    position:absolute;left:0;right:0;bottom:2px;z-index:4;
+    display:flex;justify-content:center;gap:2px;
+  }
+  .car-dots button{background:none;border:none;padding:16px 5px;cursor:pointer;line-height:0}
+  .car-dots button:before{
+    content:"";display:block;width:8px;height:8px;border-radius:50%;
+    background:rgba(246,244,250,.4);transition:width .2s ease,background .2s ease;
+  }
+  .car-dots button[aria-current="true"]:before{width:26px;border-radius:99px;background:var(--neon)}
+
+
+  /* ---------- facts ---------- */
+  .facts{display:flex;flex-wrap:wrap;gap:10px;margin-top:26px;padding:0;list-style:none}
+  .facts li{
+    display:flex;flex-direction:column;gap:3px;flex:1 1 150px;
+    background:var(--night-2);border:1px solid var(--line);border-radius:14px;padding:14px 18px;
+  }
+  .facts .k{font-size:10px;letter-spacing:.22em;text-transform:uppercase;color:var(--lilac);font-weight:700}
+  .facts .v{font-family:var(--display);font-weight:600;font-size:16px;line-height:1.35}
+
+  /* ---------- sections ---------- */
+  section{padding:58px 0}
+  .head{max-width:60ch;margin-bottom:42px}
+  .eyebrow{
+    font-size:11.5px;letter-spacing:.28em;text-transform:uppercase;
+    margin:0 0 16px;font-weight:700;
+  }
+  h2{
+    margin:0;font-family:var(--display);font-weight:600;
+    font-size:clamp(28px,5.6vw,46px);line-height:1.14;letter-spacing:-.01em;
+  }
+  .head p{margin:16px 0 0;color:var(--muted)}
+
+  /* ---------- servicios ---------- */
+  .servicios{display:grid;gap:16px}
+  .svc{
+    position:relative;background:var(--card);border:1px solid var(--line);
+    border-radius:18px;padding:28px 26px;overflow:hidden;
+    transition:transform .22s ease,border-color .22s ease;
+  }
+  .svc:before{
+    content:"";position:absolute;left:0;top:0;bottom:0;width:3px;background:var(--a);
+  }
+  .svc:after{
+    content:"";position:absolute;right:-52px;top:-52px;width:150px;height:150px;
+    border-radius:50%;background:var(--a);opacity:.16;filter:blur(30px);
+  }
+  .svc:hover{transform:translateY(-4px);border-color:color-mix(in srgb,var(--a) 55%,transparent)}
+  .svc .ico{width:30px;height:30px;margin-bottom:15px;color:var(--a)}
+  .svc h3{margin:0 0 9px;font-family:var(--display);font-weight:600;font-size:21px}
+  .svc p{margin:0;font-size:15.5px;color:var(--muted);line-height:1.62}
+  /* the wide card leads the grid on desktop */
+  .svc.wide{--a:var(--magenta)}
+
+  /* ---------- gatos / bienestar bands ---------- */
+  .band{position:relative;background:var(--night-2);border-block:1px solid var(--line)}
+  .band:before{
+    content:"";position:absolute;inset:0;pointer-events:none;
+    background:radial-gradient(ellipse 60% 70% at 78% 50%,rgba(255,79,216,.2),transparent 70%);
+  }
+  .band-grid{display:grid;gap:34px;align-items:center;position:relative}
+  .band img{width:100%;height:clamp(300px,56vw,440px);object-fit:cover;border-radius:18px}
+  .tag{
+    display:inline-flex;align-items:center;gap:8px;font-size:11.5px;letter-spacing:.22em;
+    text-transform:uppercase;font-weight:700;
+    border:1.5px solid var(--magenta);color:var(--magenta);
+    padding:7px 15px;border-radius:999px;margin-bottom:20px;
+  }
+
+  /* ---------- reseñas ---------- */
+  .resenas{position:relative}
+  .res-top{display:flex;flex-wrap:wrap;gap:22px;align-items:flex-end;margin-bottom:38px}
+  .score{display:flex;align-items:center;gap:16px}
+  .score .n{font-family:var(--display);font-weight:700;font-size:clamp(52px,12vw,86px);line-height:.9}
+  .score .st{color:var(--cyan);font-size:17px;letter-spacing:.22em}
+  .score small{display:block;color:var(--muted);font-size:14px;margin-top:4px}
+  .res-rail{
+    display:flex;gap:16px;overflow-x:auto;scroll-snap-type:x mandatory;
+    padding-bottom:12px;scrollbar-width:none;
+  }
+  .res-rail::-webkit-scrollbar{display:none}
+  .res{
+    flex:0 0 min(340px,78vw);scroll-snap-align:start;
+    background:var(--card);border:1px solid var(--line);border-radius:18px;padding:24px 22px;
+    display:flex;flex-direction:column;gap:13px;
+  }
+  .res .st{color:var(--cyan);font-size:13px;letter-spacing:.16em}
+  .res blockquote{
+    margin:0;font-size:15.5px;line-height:1.62;color:rgba(246,244,250,.86);flex:1;
+    font-weight:300;
+  }
+  .res .who{display:flex;align-items:center;gap:11px;margin-top:2px}
+  .res .av{
+    width:34px;height:34px;border-radius:50%;flex:none;display:grid;place-items:center;
+    background:var(--neon);color:#08070C;font-weight:700;font-size:14px;
+  }
+  .res .who b{display:block;font-size:14.5px;font-weight:500}
+  .res .who small{display:block;font-size:12.5px;color:var(--muted)}
+  .res-note{margin-top:20px;font-size:14px;color:var(--muted)}
+  .res-note a{border-bottom:1px solid rgba(34,211,238,.5);text-decoration:none}
+
+  /* ---------- cita ---------- */
+  .cita{
+    position:relative;overflow:hidden;
+    background:var(--night-2);border:1px solid var(--line);border-radius:24px;padding:36px 26px;
+  }
+  .cita:before{
+    content:"";position:absolute;left:-90px;bottom:-90px;width:280px;height:280px;border-radius:50%;
+    background:var(--violet);opacity:.2;filter:blur(60px);
+  }
+  .cita-in{position:relative}
+  .cita ol{margin:24px 0 0;padding:0;list-style:none;display:grid;gap:18px;counter-reset:s}
+  .cita li{position:relative;padding-left:48px;font-size:16.5px;counter-increment:s}
+  .cita li:before{
+    content:counter(s);position:absolute;left:0;top:-2px;
+    width:32px;height:32px;border-radius:50%;background:var(--neon);color:#08070C;
+    display:grid;place-items:center;font-size:14px;font-weight:700;
+  }
+  .cita li small{display:block;font-size:14.5px;color:var(--muted);margin-top:1px}
+
+  /* ---------- visita ---------- */
+  .visit-grid{display:grid;gap:32px}
+  .info{display:grid;gap:26px;margin:0}
+  .info-row dt{font-size:10px;letter-spacing:.24em;text-transform:uppercase;color:var(--lilac);margin-bottom:7px;font-weight:700}
+  .info-row dd{margin:0;font-size:16.5px;line-height:1.55}
+  .info-row dd a{display:inline-block;padding:2px 0;text-decoration:none;border-bottom:1px solid rgba(34,211,238,.5)}
+  .map-card{border:1px solid var(--line);border-radius:18px;overflow:hidden;background:var(--night-2)}
+  .map-card img{width:100%;height:clamp(220px,44vw,300px);object-fit:cover}
+  .map-foot{padding:18px 20px;display:flex;flex-wrap:wrap;gap:12px;align-items:center}
+  .map-foot p{margin:0;font-size:14.5px;color:var(--muted);flex:1 1 160px}
+  .attrib{display:block;padding:0 20px 14px;font-size:11px;color:rgba(246,244,250,.36)}
+  .local{margin-top:32px}
+  .local img{width:100%;height:auto;border-radius:18px}
+
+  /* ---------- footer ---------- */
+  footer{border-top:1px solid var(--line);padding:52px 0 118px;text-align:center}
+  footer .meta{margin:18px 0 0;font-size:14.5px;color:var(--muted);line-height:1.85}
+  footer .meta a{text-decoration:none;border-bottom:1px solid rgba(34,211,238,.45)}
+  .credit{margin-top:26px;font-size:12.5px;color:rgba(246,244,250,.34)}
+
+  /* ---------- dock ---------- */
+  .dock{
+    position:fixed;left:0;right:0;bottom:0;z-index:70;display:flex;gap:10px;padding:11px 14px;
+    background:rgba(8,7,12,.94);backdrop-filter:blur(14px);border-top:1px solid var(--line);
+  }
+  .dock .btn{flex:1;padding:14px 10px;font-size:15px}
+
+  @media(min-width:700px){
+    .servicios{grid-template-columns:1fr 1fr}
+    .cita{padding:44px 40px}
+    /* past phone width there is no touch swipe, so show every review at once
+       instead of a rail nobody can drag */
+    .res-rail{display:grid;grid-template-columns:repeat(2,1fr);overflow:visible;padding-bottom:0}
+    .res{flex:none}
+  }
+  @media(min-width:980px){
+    .car-slide img{height:clamp(430px,78vh,700px)}
+    .car-cap{
+      position:absolute;left:0;right:0;bottom:0;z-index:3;pointer-events:none;
+      padding:0 0 clamp(28px,5vw,56px);
+    }
+    .car-slide:after{background:linear-gradient(180deg,rgba(8,7,12,.72) 0%,rgba(8,7,12,.28) 38%,rgba(8,7,12,.94) 100%)}
+    .car-arrows{top:calc(50% - 60px)}
+    nav{display:flex}
+    header .header-cta{display:inline-flex}
+    .servicios{grid-template-columns:repeat(3,1fr)}
+    .res-rail{grid-template-columns:repeat(3,1fr)}
+    .svc.wide{grid-column:span 2}
+    .band-grid{grid-template-columns:1fr 1fr;gap:54px}
+    .visit-grid{grid-template-columns:1fr 1fr;gap:54px}
+    section{padding:104px 0}
+    footer{padding-bottom:54px}
+    .dock{display:none}
+  }
+  @media(prefers-reduced-motion:reduce){
+    *{animation-duration:.001ms !important;animation-iteration-count:1 !important;transition-duration:.001ms !important}
+    html{scroll-behavior:auto}
+    .car-track{scroll-behavior:auto}
+  }
+</style>
+</head>
+<body>
+
+<header>
+  <div class="wrap bar">
+    <span class="lockup">
+      <span class="name neon-text">Peluqueando Patas</span>
+      <span class="sara">by Sara</span>
+    </span>
+    <nav>
+      <a href="#servicios">Servicios</a>
+      <a href="#bienestar">Bienestar</a>
+      <a href="#gatos">Gatos</a>
+      <a href="#resenas">Reseñas</a>
+      <a href="#cita">Pedir cita</a>
+    </nav>
+    <a class="btn btn-neon header-cta" href="https://wa.me/34624396476">Pedir cita</a>
+  </div>
+</header>
+
+<main>
+
+  <!-- HERO CAROUSEL -->
+  <div class="hero">
+    <div class="car" id="hero-car">
+     <div class="car-media">
+      <div class="car-track" tabindex="0" aria-label="Fotos del salón">
+        <div class="car-slide"><img src="assets/hero-1.jpg" alt="Caniche blanco recién arreglado" fetchpriority="high"></div>
+        <div class="car-slide"><img src="assets/hero-2.jpg" alt="Gato blanco y negro tras su sesión"></div>
+        <div class="car-slide"><img src="assets/hero-3.jpg" alt="Caniche color crema recién arreglado"></div>
+        <div class="car-slide"><img src="assets/hero-4.jpg" alt="West Highland terrier blanco al sol"></div>
+        <div class="car-slide"><img src="assets/hero-6.jpg" alt="Perro pequeño esperando su turno"></div>
+      </div>
+
+      <div class="car-arrows">
+        <button type="button" data-dir="-1" aria-label="Foto anterior">‹</button>
+        <button type="button" data-dir="1" aria-label="Foto siguiente">›</button>
+      </div>
+      <div class="car-dots" role="tablist" aria-label="Ir a la foto"></div>
+     </div>
+
+      <div class="car-cap">
+        <div class="wrap sign">
+          <span class="hero-chip">
+            <b>5,0</b><span class="st">★★★★★</span>
+            <span style="color:rgba(246,244,250,.72)">24 reseñas en Google</span>
+          </span>
+          <h1 style="margin:0">
+            <span class="name neon-text">Peluqueando Patas</span>
+            <span class="sara">by Sara</span>
+          </h1>
+          <p>Perros y gatos, en el Zoco de Rivas. Su beauty session, sin prisas y parando cuando hace falta.</p>
+          <div class="hero-actions">
+            <a class="btn btn-neon" href="https://wa.me/34624396476">Pedir cita por WhatsApp</a>
+            <a class="btn btn-line" href="#servicios">Ver servicios</a>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <div class="wrap">
+      <ul class="facts">
+        <li><span class="k">Dónde</span><span class="v">Zoco de Rivas, local 7</span></li>
+        <li><span class="k">Abro</span><span class="v">Desde las 9:30, con cita</span></li>
+        <li><span class="k">Atiendo</span><span class="v">Perros y gatos</span></li>
+        <li><span class="k">Teléfono</span><span class="v">624 39 64 76</span></li>
+      </ul>
+    </div>
+  </div>
+
+  <!-- SERVICIOS -->
+  <section id="servicios">
+    <div class="wrap">
+      <div class="head">
+        <p class="eyebrow neon-text">Servicios</p>
+        <h2>Lo que necesita cada uno</h2>
+        <p>Su bienestar va primero: la piel, el manto y también cómo se siente durante la sesión. Cuéntame cómo es el tuyo y te digo qué le hace falta. Si no necesita algo, también te lo digo.</p>
+      </div>
+
+      <div class="servicios">
+        <article class="svc wide">
+          <svg class="ico" viewBox="0 0 32 32" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round">
+            <path d="m10 11-2-5 4.4 2.6M22 11l2-5-4.4 2.6"/>
+            <path d="M12.6 8.6c1-.4 2.2-.6 3.4-.6s2.4.2 3.4.6c3 1.3 5.1 4.2 5.1 7.7 0 4.7-3.8 8.5-8.5 8.5S7.5 21 7.5 16.3c0-3.5 2.1-6.4 5.1-7.7Z"/>
+            <path d="M16 18v1.6M16 19.6c-.8 1-2 1.1-2.8.4M16 19.6c.8 1 2 1.1 2.8.4"/>
+          </svg>
+          <h3>Perros y gatos</h3>
+          <p>Gatos también, que es raro encontrar quien los coja. Con ellos hay que ir de otra manera y con más tiempo.</p>
+        </article>
+        <article class="svc" style="--a:var(--violet)">
+          <svg class="ico" viewBox="0 0 32 32" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round">
+            <path d="M16 5c3.5 4.2 6 7.4 6 10.2A6 6 0 0 1 10 15.2C10 12.4 12.5 9.2 16 5Z"/>
+            <path d="M8 24c2 1.6 4 1.6 6 0s4-1.6 6 0 4 1.6 6 0"/>
+          </svg>
+          <h3>Baño e hidratación</h3>
+          <p>Champú según la piel que tenga. Si tiene picores o caspa, dímelo antes y lo cambio.</p>
+        </article>
+        <article class="svc" style="--a:var(--cyan)">
+          <svg class="ico" viewBox="0 0 32 32" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round">
+            <circle cx="8" cy="24" r="3.4"/><circle cx="24" cy="24" r="3.4"/><path d="M10.4 21.6 24 5M21.6 21.6 8 5"/>
+          </svg>
+          <h3>Corte de raza y stripping</h3>
+          <p>Corte de raza, a tijera si lo prefieres, y stripping para las de pelo duro tipo westy o schnauzer.</p>
+        </article>
+        <article class="svc" style="--a:var(--lilac)">
+          <svg class="ico" viewBox="0 0 32 32" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round">
+            <rect x="6" y="6" width="20" height="8" rx="2.6"/><path d="M9 14v5M13 14v7M17 14v5M21 14v7M25 14v5"/>
+          </svg>
+          <h3>Deslanado</h3>
+          <p>Para las de doble capa. Es lo que le quita el subpelo muerto y hace que suelte bastante menos.</p>
+        </article>
+        <article class="svc" style="--a:var(--magenta)">
+          <svg class="ico" viewBox="0 0 32 32" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round">
+            <circle cx="16" cy="16" r="9"/><circle cx="16" cy="16" r="4"/><path d="M16 4v3M16 25v3M4 16h3M25 16h3"/>
+          </svg>
+          <h3>Dermo y ozono</h3>
+          <p>Tratamientos dermo-cosméticos y ozono, para pieles delicadas o pelo apagado.</p>
+        </article>
+        <article class="svc" style="--a:var(--violet)">
+          <svg class="ico" viewBox="0 0 32 32" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round">
+            <path d="M16 6c1.6 0 3 1.3 3 3v3h4a3 3 0 0 1 3 3c0 5.5-4.5 10-10 10S6 20.5 6 15a3 3 0 0 1 3-3h4V9c0-1.7 1.4-3 3-3Z"/>
+          </svg>
+          <h3>Higiene completa</h3>
+          <p>Uñas, oídos, almohadillas y zona íntima. Dímelo si notas que se lame mucho una pata.</p>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- BIENESTAR / OZONOTERAPIA -->
+  <section id="bienestar" class="band">
+    <div class="wrap band-grid">
+      <img src="assets/hero-5.jpg" alt="Perro tranquilo esperando su sesión de ozonoterapia">
+      <div>
+        <span class="tag">Bienestar</span>
+        <h2>Baños de ozonoterapia</h2>
+        <p style="color:var(--muted);margin:16px 0 0">
+          Para pieles sensibles, picores o pelo apagado. El ozono ayuda a calmar la piel y dejar el
+          manto más sano, y siempre a su ritmo, sin agobios. Cada sesión es personalizada: cuido tanto
+          lo físico (piel, manto y pelaje) como lo emocional, porque un peludo tranquilo se deja
+          cuidar mejor.
+        </p>
+        <div class="hero-actions">
+          <a class="btn btn-line" href="https://wa.me/34624396476">Preguntar por ozonoterapia</a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- GATOS -->
+  <section id="gatos" class="band">
+    <div class="wrap band-grid">
+      <div>
+        <span class="tag">No solo perros</span>
+        <h2>También hago gatos</h2>
+        <p style="color:var(--muted);margin:16px 0 0">
+          Casi nadie los coge, y se entiende, porque hay que ir de otra manera. Baño, cepillado
+          y los nudos que ya no salen con el cepillo de casa. Si un día no está por la labor, lo
+          dejamos y probamos otro día.
+        </p>
+        <div class="hero-actions">
+          <a class="btn btn-line" href="https://wa.me/34624396476">Preguntar por mi gato</a>
+        </div>
+      </div>
+      <img src="assets/gato.jpg" alt="Gato blanco y negro tranquilo sobre la mesa de trabajo">
+    </div>
+  </section>
+
+  <!-- RESEÑAS -->
+  <section id="resenas" class="resenas">
+    <div class="wrap">
+      <div class="res-top">
+        <div class="score">
+          <div>
+            <div class="n neon-text">5,0</div>
+          </div>
+          <div>
+            <div class="st">★★★★★</div>
+            <small>24 reseñas en Google, todas de cinco estrellas</small>
+          </div>
+        </div>
+        <div style="flex:1"></div>
+      </div>
+
+      <div class="res-rail" tabindex="0" aria-label="Reseñas de clientes">
+        <article class="res">
+          <div class="st">★★★★★</div>
+          <blockquote>Tengo un westy y me ha costado mucho encontrar un sitio donde le hagan el stripping y el corte tan perfecto. Sara es muy profesional y muy cariñosa, estoy encantada, la recomiendo 100%.</blockquote>
+          <div class="who"><span class="av">C</span><div><b>Cristina Calvo</b><small>Hace 2 meses</small></div></div>
+        </article>
+        <article class="res">
+          <div class="st">★★★★★</div>
+          <blockquote>Excelente servicio. Mi gata salió muy bien peluqueada. ¡Gracias, Sara!</blockquote>
+          <div class="who"><span class="av">C</span><div><b>Cecilia Voter</b><small>Hace un mes</small></div></div>
+        </article>
+        <article class="res">
+          <div class="st">★★★★★</div>
+          <blockquote>Por fin Bruna y Lula han podido volver a la pelu sin ningún miedo. Gracias Sara por tratarlas tan bien y hacerte querer por ellas. Contigo están bien y tranquilas.</blockquote>
+          <div class="who"><span class="av">A</span><div><b>Así Comunica</b><small>Hace 2 meses</small></div></div>
+        </article>
+        <article class="res">
+          <div class="st">★★★★★</div>
+          <blockquote>Siempre encantadora con Zeus. Es al único peluquero al que van sin poner resistencia. Trabajo impecable.</blockquote>
+          <div class="who"><span class="av">J</span><div><b>Julián Soria</b><small>Hace 2 meses</small></div></div>
+        </article>
+        <article class="res">
+          <div class="st">★★★★★</div>
+          <blockquote>Una profesional extraordinaria, con tratamientos dermo-cosméticos y ozono a unos precios muy competitivos. Mis pequeños y el grandote van muy felices, y eso ya es una gran señal.</blockquote>
+          <div class="who"><span class="av">M</span><div><b>María Paz Palazón</b><small>Hace un mes</small></div></div>
+        </article>
+        <article class="res">
+          <div class="st">★★★★★</div>
+          <blockquote>Sin duda Sara es toda una profesional y lo demuestra con la paciencia y la dedicación que pone. Trata a los perretes con amor y mimo. Mi perrita y yo no la cambiamos por nadie.</blockquote>
+          <div class="who"><span class="av">A</span><div><b>Amparo Medianero</b><small>Hace 2 meses</small></div></div>
+        </article>
+      </div>
+
+      <p class="res-note">
+        Reseñas reales publicadas en Google.
+        <a href="https://www.google.com/maps/place/Peluqueando+Patas+by+Sara/data=!4m7!3m6!1s0xd423be7c1fe885d:0x6f2de7080f0f22bb!8m2!3d40.3664134!4d-3.5374954!16s%2Fg%2F11nj93q3f7!19sChIJXYj-wec7Qg0RuyIPDwjnLW8">Verlas todas</a>
+      </p>
+    </div>
+  </section>
+
+  <!-- CITA -->
+  <section id="cita">
+    <div class="wrap">
+      <div class="cita">
+        <div class="cita-in">
+          <p class="eyebrow neon-text">Pedir cita</p>
+          <h2>Dime esto y te busco hueco</h2>
+          <ol>
+            <li>Nombre y raza<small>Así sé cuánto rato reservarle.</small></li>
+            <li>Qué necesita<small>Baño, corte, deslanado, o cuéntame cómo está y lo vemos.</small></li>
+            <li>Día y hora que te viene bien<small>Te digo el hueco más cercano que tenga.</small></li>
+          </ol>
+          <div class="hero-actions">
+            <a class="btn btn-neon" href="https://wa.me/34624396476">Escribir por WhatsApp</a>
+            <a class="btn btn-line" href="tel:+34624396476">Llamar</a>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- VISITA -->
+  <section id="visita">
+    <div class="wrap">
+      <div class="head">
+        <p class="eyebrow neon-text">Dónde estamos</p>
+        <h2>En el Zoco de Rivas, local 7</h2>
+      </div>
+      <div class="visit-grid">
+        <dl class="info">
+          <div class="info-row">
+            <dt>Dirección</dt>
+            <dd>P.º de la Chopera, 9, local 7<br>Zoco de Rivas<br>28523 Rivas-Vaciamadrid, Madrid</dd>
+          </div>
+          <div class="info-row">
+            <dt>Horario</dt>
+            <dd>Abro a las 9:30. Siempre con cita, así que escríbeme y buscamos hueco.</dd>
+          </div>
+          <div class="info-row">
+            <dt>Contacto</dt>
+            <dd><a href="tel:+34624396476">624 39 64 76</a><br><a href="https://wa.me/34624396476">Escríbeme por WhatsApp</a></dd>
+          </div>
+        </dl>
+        <div>
+          <div class="map-card">
+            <a href="https://www.google.com/maps/place/Peluqueando+Patas+by+Sara/data=!4m7!3m6!1s0xd423be7c1fe885d:0x6f2de7080f0f22bb!8m2!3d40.3664134!4d-3.5374954!16s%2Fg%2F11nj93q3f7!19sChIJXYj-wec7Qg0RuyIPDwjnLW8" aria-label="Ver la ubicación en Google Maps">
+              <img src="assets/map.jpg" alt="Mapa del Zoco de Rivas">
+            </a>
+            <div class="map-foot">
+              <p>En la zona comercial del Zoco, con aparcamiento cerca.</p>
+              <a class="btn btn-line" href="https://www.google.com/maps/place/Peluqueando+Patas+by+Sara/data=!4m7!3m6!1s0xd423be7c1fe885d:0x6f2de7080f0f22bb!8m2!3d40.3664134!4d-3.5374954!16s%2Fg%2F11nj93q3f7!19sChIJXYj-wec7Qg0RuyIPDwjnLW8">Abrir en Maps</a>
+            </div>
+            <small class="attrib">Mapa © colaboradores de OpenStreetMap</small>
+          </div>
+        </div>
+      </div>
+      <!-- her own lit sign, full width: it is the thing people look for in the Zoco -->
+      <div class="local"><img src="assets/local.jpg" alt="Fachada de Peluqueando Patas by Sara en el Zoco de Rivas"></div>
+    </div>
+  </section>
+
+</main>
+
+<footer>
+  <div class="wrap">
+    <span class="lockup" style="text-align:center">
+      <span class="name neon-text">Peluqueando Patas</span>
+      <span class="sara">by Sara</span>
+    </span>
+    <p class="meta">
+      P.º de la Chopera, 9, local 7 · Zoco de Rivas · 28523 Rivas-Vaciamadrid, Madrid<br>
+      <a href="tel:+34624396476">624 39 64 76</a> · Abro a las 9:30, con cita previa
+    </p>
+    <p class="credit">Borrador de web preparado por Nulix Websites</p>
+  </div>
+</footer>
+
+<div class="dock">
+  <a class="btn btn-neon" href="https://wa.me/34624396476">WhatsApp</a>
+  <a class="btn btn-line" href="#visita">Cómo llegar</a>
+</div>
+
+<script>
+(function () {
+  // hero carousel
+  var root = document.getElementById('hero-car');
+  if (!root) return;
+  var track = root.querySelector('.car-track');
+  var slides = Array.prototype.slice.call(root.querySelectorAll('.car-slide'));
+  var dotWrap = root.querySelector('.car-dots');
+  var reduced = window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+  var index = 0, timer = null;
+
+  slides.forEach(function (_, i) {
+    var b = document.createElement('button');
+    b.type = 'button';
+    b.setAttribute('aria-label', 'Foto ' + (i + 1));
+    b.addEventListener('click', function () { go(i, true); });
+    dotWrap.appendChild(b);
+  });
+  var dots = Array.prototype.slice.call(dotWrap.children);
+
+  function paint() {
+    dots.forEach(function (d, i) { d.setAttribute('aria-current', i === index ? 'true' : 'false'); });
+  }
+  function go(i, stop) {
+    index = (i + slides.length) % slides.length;
+    track.scrollTo({ left: slides[index].offsetLeft, behavior: reduced ? 'auto' : 'smooth' });
+    paint();
+    if (stop) rest();
+  }
+  root.querySelectorAll('.car-arrows button').forEach(function (b) {
+    b.addEventListener('click', function () { go(index + Number(b.dataset.dir), true); });
+  });
+  // keep the dots honest when the user swipes
+  var settle;
+  track.addEventListener('scroll', function () {
+    clearTimeout(settle);
+    settle = setTimeout(function () {
+      var near = 0, best = Infinity;
+      slides.forEach(function (s, i) {
+        var d = Math.abs(s.offsetLeft - track.scrollLeft);
+        if (d < best) { best = d; near = i; }
+      });
+      index = near; paint();
+    }, 90);
+  }, { passive: true });
+  track.addEventListener('keydown', function (e) {
+    if (e.key === 'ArrowRight') { e.preventDefault(); go(index + 1, true); }
+    if (e.key === 'ArrowLeft') { e.preventDefault(); go(index - 1, true); }
+  });
+
+  function play() { if (!reduced) timer = setInterval(function () { go(index + 1); }, 5200); }
+  function rest() { clearInterval(timer); play(); }
+  root.addEventListener('mouseenter', function () { clearInterval(timer); });
+  root.addEventListener('mouseleave', play);
+  document.addEventListener('visibilitychange', function () {
+    if (document.hidden) clearInterval(timer); else play();
+  });
+  paint(); play();
+})();
+</script>
+
+</body>
+</html>
